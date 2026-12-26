@@ -1,0 +1,14 @@
+/* Renkler src/tema/renkler.ts ile aynı (acik / koyu). */
+:root{--zemin:#F3F5F4;--yuzey:#FFFFFF;--metin:#1B2427;--soluk:#5E6A6E;--vurgu:#1A586A;--cizgi:#D3DBD8}
+@media (prefers-color-scheme:dark){:root{--zemin:#0F1518;--yuzey:#172024;--metin:#E9EFEE;--soluk:#98A6AA;--vurgu:#6FB7C7;--cizgi:#2C3A40}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--zemin);color:var(--metin);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 20px 64px}
+header{display:flex;align-items:center;gap:14px;margin-bottom:24px}
+header img{width:56px;height:56px;border-radius:13px}
+h1{font-size:28px;margin:0}
+h2{font-size:20px;margin:32px 0 8px}
+section{background:var(--yuzey);border:1px solid var(--cizgi);border-radius:16px;padding:4px 22px 18px;margin-bottom:20px}
+a{color:var(--vurgu)}
+.soluk{color:var(--soluk);font-size:15px}
+nav{font-size:15px;margin-bottom:8px}

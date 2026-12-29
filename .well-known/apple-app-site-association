@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["D8ALDNV98J.com.cenkerarin.gunluk"],
+        "components": [{ "/": "/gunluk/oyna/*" }]
+      }
+    ]
+  }
+}
